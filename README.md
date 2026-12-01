@@ -1,5 +1,5 @@
-# prototipo-zamp
-Realizando as melhorias e versionamento dos prototipo  front-end da ZAMP. Utilizando HTML e CSS 
+# Protótipo ZAMP
+Realizando as melhorias e versionamento do protótipo do front-end da ZAMP. Utilizando HTML e CSS. 
 
 ## 📁 Estrutura de pastas
 
